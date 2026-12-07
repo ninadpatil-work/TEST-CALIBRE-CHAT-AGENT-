@@ -1,0 +1,10 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+streamlit>=1.41
+requests>=2.32
+python-dotenv>=1.0
+langgraph>=0.2
+langchain-ollama>=0.2
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+psycopg[binary]>=3.2

@@ -1,0 +1,1 @@
+"""Test Calibre Copilot prototype."""

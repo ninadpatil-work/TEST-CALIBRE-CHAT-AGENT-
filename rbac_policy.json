@@ -1,0 +1,171 @@
+{
+  "Admin": {
+    "actions": [
+      "projects:read",
+      "projects:manage",
+      "releases:read",
+      "releases:manage",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage",
+      "users:manage",
+      "roles:manage"
+    ],
+    "project_ids": [
+      "*"
+    ]
+  },
+  "Support Admin": {
+    "actions": [
+      "projects:read",
+      "releases:read",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage"
+    ],
+    "project_ids": [
+      "TC-DEMO-PAY"
+    ]
+  },
+  "QA Tester": {
+    "actions": [
+      "projects:read",
+      "releases:read",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage"
+    ],
+    "project_ids": [
+      "TC-DEMO-PAY"
+    ]
+  },
+  "Developer": {
+    "actions": [
+      "projects:read",
+      "releases:read",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage"
+    ],
+    "project_ids": [
+      "TC-DEMO-PAY"
+    ]
+  },
+  "Automation Developer": {
+    "actions": [
+      "projects:read",
+      "releases:read",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage"
+    ],
+    "project_ids": [
+      "TC-DEMO-PAY"
+    ]
+  },
+  "Business Analyst": {
+    "actions": [
+      "projects:read",
+      "releases:read",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage"
+    ],
+    "project_ids": [
+      "TC-DEMO-PAY"
+    ]
+  },
+  "Project Manager": {
+    "actions": [
+      "projects:read",
+      "releases:read",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage"
+    ],
+    "project_ids": [
+      "TC-DEMO-PAY"
+    ]
+  },
+  "QA Tester Role": {
+    "actions": [
+      "projects:read",
+      "releases:read",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage"
+    ],
+    "project_ids": [
+      "TC-DEMO-PAY"
+    ]
+  },
+  "QA Testers": {
+    "actions": [
+      "projects:read",
+      "releases:read",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage"
+    ],
+    "project_ids": [
+      "TC-DEMO-PAY"
+    ]
+  },
+  "Project Lead": {
+    "actions": [
+      "projects:read",
+      "releases:read",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage"
+    ],
+    "project_ids": [
+      "TC-DEMO-PAY"
+    ]
+  },
+  "QA Test Lead": {
+    "actions": [
+      "projects:read",
+      "releases:read",
+      "agent:use",
+      "project_health:read",
+      "execution:read",
+      "defects:read",
+      "test_cases:read",
+      "conversations:manage"
+    ],
+    "project_ids": [
+      "3"
+    ]
+  }
+}
